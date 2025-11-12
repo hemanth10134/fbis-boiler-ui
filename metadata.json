@@ -1,0 +1,5 @@
+{
+  "name": "FBIS (Factory Boiler Inspection System)",
+  "description": "A web application for the Factory Boiler Inspection System (FBIS), replicating a government portal's UI for login, a welcome screen, and a detailed application form.",
+  "requestFramePermissions": []
+}
